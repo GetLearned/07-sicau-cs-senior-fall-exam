@@ -1,0 +1,57 @@
+.obsidian/workspace.json
+
+mcp.json
+.cursor
+.vscode
+.vs/
+*.exe
+*.o
+*.obj
+*.lib
+*.dll
+*.so
+*.dylib
+*.a
+*.h
+*.hpp
+tempCodeRunnerFile.*
+*.ini
+Project Backups
+.DS_Store
+media/
+.claude/
+
+# google drive
+.tmp.driveupload
+.tmp.drivedownload
+test.dSYM
+
+# logs
+*.tlog
+*.log
+
+# python
+__pycache__/
+.venv/
+
+# rust
+target/
+Cargo.lock
+Cargo.toml
+
+# 编译产物
+build/
+*.dSYM/
+
+# 可执行文件
+main
+
+# AI
+.hermes
+
+# 电子书与个人记录
+电子书/
+todo.md
+链接.md
+
+.project_trash
