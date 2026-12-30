@@ -1,0 +1,2 @@
+# 从本目录运行安装，使用同级 Git 仓库中的本地开发版本。
+-e ../../question-bank-toolkit

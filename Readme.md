@@ -2,6 +2,10 @@
 
 川农大计算机专业大四上复习资料
 
+[机器学习和编译原理题库](线上题库/题库索引.md) · [阅读和导入压缩包](线上题库/README.md#下载题库) · [维护、校验与导出说明](线上题库/README.md#在资料仓库使用)
+
+本仓库使用 [GetLearned/question-bank-toolkit](https://github.com/GetLearned/question-bank-toolkit) 管理题库。工具从 Excel 母表检查重复题和答案冲突，分别导出阅读版与刷刷题导入版并打包。只需复习的同学可以直接下载上面的压缩包。
+
 由于不使用lfs的情况下git单次提交不能超过100MB，对每个课程，主要是以下内容:
 
 - 笔记：复习笔记

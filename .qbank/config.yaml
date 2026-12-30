@@ -1,0 +1,8 @@
+version: 1
+subjects:
+  machine-learning:
+    name: 机器学习
+    source: 02-机器学习
+  compiler-principles:
+    name: 编译原理
+    source: 01-编译原理

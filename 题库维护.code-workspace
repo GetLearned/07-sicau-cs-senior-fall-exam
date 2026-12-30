@@ -1,0 +1,6 @@
+{
+  "folders": [
+    { "name": "复习资料", "path": "." },
+    { "name": "题库工具", "path": "../question-bank-toolkit" }
+  ]
+}
