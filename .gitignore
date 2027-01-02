@@ -56,5 +56,12 @@ todo.md
 
 .project_trash
 
-# 早期会话生成的本地题库快捷入口
+# 线上题库仅保留下载文件，维护文件放在 .qbank/subjects/。
 /线上题库/*/outputs/
+/线上题库/**/scripts/
+/线上题库/**/*.sh
+/线上题库/**/*.py
+/线上题库/**/requirements.txt
+/线上题库/**/config.yaml
+/线上题库/**/题库.xlsx
+/线上题库/**/校验报告.md

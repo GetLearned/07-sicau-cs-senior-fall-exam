@@ -1,4 +1,5 @@
 version: 1
+layout: split
 subjects:
   machine-learning:
     name: 机器学习
