@@ -9,9 +9,13 @@
 
 [注册表](config.yaml) 已设置 `layout: split`。编辑母表后重新导出，避免直接改写生成的 Word、PDF、Markdown、Excel 导入表或 ZIP。校验报告、发布记录和维护文档与母表放在一起，下载目录只提供成品和使用说明。
 
+## 本地打包与远程下载
+
+[注册表](config.yaml) 中的 `index_archives: false` 让题库索引只提供原件链接。单科 ZIP 和全科合集仍按原路径在本地生成，由 Git 忽略。请勿强制提交压缩包。更新题量时同步检查下载页中的 Excel 文件名。
+
 ## 使用独立工具
 
-本仓库需要支持[分离布局](https://github.com/GetLearned/question-bank-toolkit/blob/main/docs/workflow.md#分开维护文件和下载文件)的工具源码，早期 v0.1.0 安装包尚不支持。以下命令从复习资料仓库根目录执行。已有同级工具仓库时请跳过克隆，确保源码已更新。
+请使用同时支持[分离布局](https://github.com/GetLearned/question-bank-toolkit/blob/main/docs/workflow.md#分开维护文件和下载文件)和 [`index_archives`](https://github.com/GetLearned/question-bank-toolkit/blob/main/docs/workflow.md#压缩包只在本地保留) 的工具源码。早期 v0.1.0 安装包尚不支持这些配置。以下命令从复习资料仓库根目录执行。已有同级工具仓库时请跳过克隆，确保源码已更新。
 
 ```bash
 git clone https://github.com/GetLearned/question-bank-toolkit.git ../question-bank-toolkit
@@ -32,7 +36,7 @@ qbank status
 
 - 只更新某一科可用 `qbank export 机器学习 --online` 或 `qbank export 编译原理 --reading`。单科导出保留上一次全科合集。
 - 临时验证可用 `qbank export --all --no-pdf --out .qbank/work/试跑`，生成的报告和文件都在临时目录内。
-- 完整导出成功后，核对[题库索引](../线上题库/题库索引.md)、各科报告及压缩包。正式 Word 和正式 Excel 选择一种上传，试导样本只在临时库使用。工具不会自动上传。
+- 完整导出成功后，核对[题库索引](../线上题库/题库索引.md)、各科报告及本地压缩包。正式 Word 和正式 Excel 选择一种上传，试导样本只在临时库使用。工具不会自动上传。
 
 ## 新增课程
 

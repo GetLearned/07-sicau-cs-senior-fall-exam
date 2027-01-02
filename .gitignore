@@ -13,6 +13,7 @@ mcp.json
 *.dylib
 *.a
 *.h
+!/01-编译原理/课件/26/by22/pl0.h
 *.hpp
 tempCodeRunnerFile.*
 *.ini
@@ -65,3 +66,13 @@ todo.md
 /线上题库/**/config.yaml
 /线上题库/**/题库.xlsx
 /线上题库/**/校验报告.md
+
+# 课程资料和题库直接提供普通文件，原始压缩包和导出合集仅留在本地。
+*.[zZ][iI][pP]
+*.[rR][aA][rR]
+*.7[zZ]
+*.[tT][aA][rR]
+*.[tT][gG][zZ]
+*.[tT][aA][rR].[gG][zZ]
+*.[tT][aA][rR].[bB][zZ]2
+*.[tT][aA][rR].[xX][zZ]

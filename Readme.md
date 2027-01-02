@@ -2,14 +2,11 @@
 
 川农大计算机专业大四上复习资料
 
-由于不使用lfs的情况下git单次提交不能超过100MB，对每个课程，主要是以下内容:
+各科资料按目录存放，可以直接查看或下载单个文件。
 
-- 笔记：复习笔记
-- 课件：课程课件
-- 习题：网络或老师提供的习题
-
-
-本仓库比较大，直接使用git clone可能报错，建议直接下载需要的文件或者使用[GitZip for github](https://microsoftedge.microsoft.com/addons/detail/gitzip-for-github/nlgkiabjnbdndgblhcaobimbpifcdkjj)插件。
+- 笔记与复习总结
+- 课程课件，含[编译原理各版课件和 PL/0 示例工程](01-编译原理/课件/README.md)
+- 网络或老师提供的习题
 
 希望这些文件能够帮助到你。
 
@@ -29,6 +26,6 @@ git sparse-checkout set "01-编译原理"
 
 ## 线上题库
 
-[机器学习和编译原理题库](线上题库/题库索引.md) · [阅读和导入压缩包](线上题库/README.md#下载题库) · [维护、校验与导出说明](.qbank/README.md)
+[机器学习和编译原理题库](线上题库/题库索引.md) · [阅读和导入文件](线上题库/README.md#下载题库) · [维护、校验与导出说明](.qbank/README.md)
 
-本仓库使用 [GetLearned/question-bank-toolkit](https://github.com/GetLearned/question-bank-toolkit) 管理题库。工具从 Excel 母表检查重复题和答案冲突，分别导出阅读版与刷刷题导入版并打包。只需复习的同学可以直接下载上面的压缩包。
+两科共 735 题，可直接打开 Markdown 自测，或下载 PDF、Word 和 Excel。题库由 [GetLearned/question-bank-toolkit](https://github.com/GetLearned/question-bank-toolkit) 维护。

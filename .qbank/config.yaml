@@ -1,5 +1,6 @@
 version: 1
 layout: split
+index_archives: false
 subjects:
   machine-learning:
     name: 机器学习
